@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="cursor"></div>
+<button id="intro"><span>❤</span>Tap to open</button>
+<audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+
+<main>
+<section class="page active">
+  <div class="clock"><i id="hourHand"></i><i id="minHand"></i><i id="secHand"></i></div>
+  <p id="countdown"></p>
+  <h1>Happy New Year <b>2027</b></h1>
+  <button class="btn" data-go="1">Open Your Surprise ❤️</button>
+</section>
+
+<section class="page">
+  <h2>A Little Something For You...</h2>
+  <div class="glass"><p id="message"></p></div>
+  <div class="row">
+    <button class="btn ghost" id="skip">Show full message</button>
+    <button class="btn" data-go="2">Let's Relive Our Memories</button>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Our Beautiful Memories ❤️</h2>
+  <div id="stage"></div>
+  <div class="row">
+    <button class="arrow" id="prev" aria-label="Previous">‹</button>
+    <span id="count"></span>
+    <button class="arrow" id="next" aria-label="Next">›</button>
+  </div>
+  <button class="btn" data-go="3">Mere Dil Ki Baatein</button>
+</section>
+
+<section class="page">
+  <h2>Kyun Ho Tum Itni Khaas</h2>
+  <p class="final">Dil ko dabati jao, har dafa ek nayi baat ❤️</p>
+  <button id="heart" aria-label="Agli baat">❤</button>
+  <p id="reason" aria-live="polite"></p>
+  <button class="btn" data-go="4">One Last Surprise</button>
+</section>
+
+<section class="page">
+  <h2>Forever Grateful For These Memories</h2>
+  <p class="final">Guzra saal tumhare saath khoobsurat tha. 2027 bhi, aur budhay honay tak har saal, saath. ❤️</p>
+  <div id="videos"></div>
+  <button class="btn" data-go="0">Replay ↻</button>
+</section>
+</main>
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
